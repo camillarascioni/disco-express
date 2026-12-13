@@ -1,0 +1,119 @@
+/* ---------- ALL SLIDES ---------- */
+.reveal-viewport { background-color: #111; }
+
+.reveal { font-size: 32px; color: #f4ecd8; }
+
+/* body text: Jost, like the website */
+.reveal .slides section:not(#title-slide) p,
+.reveal .slides section:not(#title-slide) li,
+.reveal .slides section:not(#title-slide) div:not(.sourceCode) {
+  font-family: 'Jost', Arial, sans-serif !important;
+}
+
+/* slide titles: Oswald, red */
+.reveal h2 {
+  font-family: 'Oswald', Impact, sans-serif;
+  font-size: 1.4em;
+  color: #e63946;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  text-align: center;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #f4ecd8;
+  margin-bottom: 24px;
+}
+
+.reveal .slides section { text-align: center; }
+.reveal a { color: #e63946; }
+
+.reveal ul { display: table; margin: 0 auto; text-align: left; }
+.reveal ul li { margin-bottom: 0.4em; }
+
+.reveal .columns { align-items: center !important; }
+.reveal .columns > .column { align-self: center !important; }
+.reveal img.spaced { margin-bottom: 32px; }
+
+/* images */
+.reveal section img {
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+  border: 1px solid rgba(244, 236, 216, 0.3);
+}
+
+/* two photos side by side */
+.reveal .photos {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+.reveal .photos > * { flex: 1 1 0; min-width: 0; margin: 0; }
+.reveal .photos img { width: 100%; height: auto; }
+
+/* three photos, a bit wider */
+.reveal .photos.wide { margin-left: -50px; margin-right: -50px; gap: 12px; }
+
+/* phone slide: image and code centered together */
+.reveal .phone { display: flex; align-items: center; justify-content: center; gap: 48px; }
+.reveal .phone > * { margin: 0; }
+.reveal .phone-text { flex: 0 1 700px; min-width: 0; text-align: center; }
+.reveal .phone-text pre { margin: 0 auto 16px; }
+
+/* code */
+.reveal pre { font-size: 0.55em; width: 100%; box-shadow: none; text-align: left; }
+.reveal div.sourceCode { border-radius: 10px; border: 1px solid #444; }
+
+/* ---------- FIRST SLIDE ---------- */
+.reveal #title-slide h1.title {
+  font-family: 'Oswald', Impact, sans-serif;
+  font-size: 3.4em;
+  color: #e63946;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 10px;
+}
+
+.reveal #title-slide p.subtitle {      /* Website redesign */
+  font-family: 'Jost', Arial, sans-serif;
+  font-size: 1em;
+  color: #f4ecd8;
+  margin-bottom: 0;
+}
+
+.reveal #title-slide .course-info { font-size: 0.65em; }
+
+.reveal #title-slide .quarto-title-authors { margin-top: 5px; }
+
+.reveal #title-slide .quarto-title-author-name {
+  font-family: 'Oswald', Impact, sans-serif;
+  font-size: 1.5em;
+  color: #f4ecd8;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* ---------- ARROWS, PROGRESS BAR, SLIDE NUMBER ---------- */
+.reveal .controls,
+.reveal .progress { color: #e63946; }
+
+.reveal .progress { height: 6px; }
+
+.reveal .slide-number {
+  right: 24px;
+  bottom: 20px;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: #e63946;
+  color: #111;
+  font-family: 'Oswald', Impact, sans-serif;
+  font-size: 16px;
+  letter-spacing: 0.1em;
+}
+
+/* ---------- FIRST SLIDE: readable text over the photo ---------- */
+.reveal #title-slide h1.title,
+.reveal #title-slide p.subtitle,
+.reveal #title-slide .quarto-title-author-name {
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+}
