@@ -37,9 +37,9 @@ format:
 ## Before
 
 ::: {.photos}
-![](images/original-home1.png)
+![](images/original-home1.png){fig-alt="Original vinilimilano.it homepage, top section"}
 
-![](images/original-home2.png)
+![](images/original-home2.png){fig-alt="Original vinilimilano.it homepage, lower section"}
 :::
 
 - Generic layout and limited product presentation
@@ -49,9 +49,9 @@ format:
 ## After
 
 ::: {.photos}
-![](images/discoexpress-home1.png)
+![](images/discoexpress-home1.png){fig-alt="DiscoExpress homepage, top section"}
 
-![](images/discoexpress-home2.png)
+![](images/discoexpress-home2.png){fig-alt="DiscoExpress homepage, lower section"}
 :::
 
 - New visual identity and clear navigation
@@ -68,7 +68,7 @@ format:
 
 ## Navbar: HTML
 
-![](images/navbar.png){.spaced width="65%"}
+![](images/navbar.png){.spaced width="65%" fig-alt="DiscoExpress navigation bar"}
 
 ```html
 <header>
@@ -87,7 +87,7 @@ format:
 
 ## Navbar: CSS
 
-![](images/navbar.png){.spaced width="65%"}
+![](images/navbar.png){.spaced width="65%" fig-alt="DiscoExpress navigation bar"}
 
 ```css
 header {
@@ -111,7 +111,7 @@ nav a:hover {
 
 :::: {.columns}
 ::: {.column width="45%"}
-![](images/carousel.png){width="100%"}
+![](images/carousel.png){width="100%" fig-alt="DiscoExpress homepage carousel"}
 
 3 slides, Bootstrap
 :::
@@ -142,11 +142,11 @@ nav a:hover {
 ## Shop, history and reviews
 
 ::: {.photos .wide}
-![](images/shop.png)
+![](images/shop.png){fig-alt="DiscoExpress shop section with product categories"}
 
-![](images/history.png)
+![](images/history.png){fig-alt="DiscoExpress history section"}
 
-![](images/reviews.png)
+![](images/reviews.png){fig-alt="DiscoExpress customer reviews"}
 :::
 
 :::: {.columns}
@@ -186,7 +186,7 @@ nav a:hover {
 
 ## Footer
 
-![](images/footer.png){.spaced width="65%"}
+![](images/footer.png){.spaced width="65%" fig-alt="DiscoExpress footer with contacts and opening hours"}
 
 :::: {.columns}
 ::: {.column width="50%"}
@@ -220,7 +220,7 @@ footer {
 
 ## Cookie banner: HTML
 
-![](images/cookies.png){.spaced width="50%"}
+![](images/cookies.png){.spaced width="50%" fig-alt="DiscoExpress cookie banner"}
 
 ```html
 <div id="cookie-banner" class="cookie-banner">
@@ -297,7 +297,7 @@ document.getElementById("decline-cookies").addEventListener("click", function ()
 ## Responsive design
 
 ::: {.phone}
-![](images/mobile.png){height="520"}
+![](images/mobile.png){height="520" fig-alt="DiscoExpress homepage on a phone"}
 
 ::: {.phone-text}
 ```css

@@ -107,7 +107,7 @@
   <link href="pitch_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="pitch_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
   <link href="pitch_files/libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
-  <style type="text/css">
+  <style>
     .reveal div.sourceCode {
       margin: 0;
       overflow: auto;
@@ -226,8 +226,8 @@ Camilla Rascioni
 <section id="before" class="slide level2 center">
 <h2>Before</h2>
 <div class="photos">
-<p><img data-src="images/original-home1.png"></p>
-<p><img data-src="images/original-home2.png"></p>
+<p><img src="images/original-home1.png" alt="Original vinilimilano.it homepage, top section"></p>
+<p><img src="images/original-home2.png" alt="Original vinilimilano.it homepage, lower section"></p>
 </div>
 <ul>
 <li>Generic layout and limited product presentation</li>
@@ -238,8 +238,8 @@ Camilla Rascioni
 <section id="after" class="slide level2 center">
 <h2>After</h2>
 <div class="photos">
-<p><img data-src="images/discoexpress-home1.png"></p>
-<p><img data-src="images/discoexpress-home2.png"></p>
+<p><img src="images/discoexpress-home1.png" alt="DiscoExpress homepage, top section"></p>
+<p><img src="images/discoexpress-home2.png" alt="DiscoExpress homepage, lower section"></p>
 </div>
 <ul>
 <li>New visual identity and clear navigation</li>
@@ -260,7 +260,7 @@ Camilla Rascioni
 <section id="navbar-html" class="slide level2 center">
 <h2>Navbar: HTML</h2>
 
-<img data-src="images/navbar.png" class="spaced r-stretch" style="width:65.0%"><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode numberSource html number-lines code-with-copy"><code class="sourceCode html"><span id="cb1-1"><a href="" aria-label="1"></a><span class="dt">&lt;</span><span class="kw">header</span><span class="dt">&gt;</span></span>
+<img src="images/navbar.png" class="spaced r-stretch" style="width:65.0%" alt="DiscoExpress navigation bar"><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode numberSource html number-lines code-with-copy"><code class="sourceCode html"><span id="cb1-1"><a href="" aria-label="1"></a><span class="dt">&lt;</span><span class="kw">header</span><span class="dt">&gt;</span></span>
 <span id="cb1-2"><a href="" aria-label="2"></a>  <span class="dt">&lt;</span><span class="kw">a</span><span class="ot"> class</span><span class="op">=</span><span class="st">"logo"</span><span class="ot"> href</span><span class="op">=</span><span class="st">"#hero"</span><span class="dt">&gt;</span></span>
 <span id="cb1-3"><a href="" aria-label="3"></a>    <span class="dt">&lt;</span><span class="kw">img</span><span class="ot"> src</span><span class="op">=</span><span class="st">"images/logo.png"</span><span class="ot"> alt</span><span class="op">=</span><span class="st">"DiscoExpress logo"</span><span class="ot"> class</span><span class="op">=</span><span class="st">"logo-img"</span><span class="dt">&gt;</span></span>
 <span id="cb1-4"><a href="" aria-label="4"></a>    <span class="dt">&lt;</span><span class="kw">span</span><span class="ot"> class</span><span class="op">=</span><span class="st">"logo-text"</span><span class="dt">&gt;&lt;</span><span class="kw">span</span><span class="ot"> class</span><span class="op">=</span><span class="st">"red"</span><span class="dt">&gt;</span>Disco<span class="dt">&lt;/</span><span class="kw">span</span><span class="dt">&gt;</span>Express<span class="dt">&lt;/</span><span class="kw">span</span><span class="dt">&gt;</span></span>
@@ -276,7 +276,7 @@ Camilla Rascioni
 <section id="navbar-css" class="slide level2 center">
 <h2>Navbar: CSS</h2>
 
-<img data-src="images/navbar.png" class="spaced r-stretch" style="width:65.0%"><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode numberSource css number-lines code-with-copy"><code class="sourceCode css"><span id="cb2-1"><a href="" aria-label="1"></a>header {</span>
+<img src="images/navbar.png" class="spaced r-stretch" style="width:65.0%" alt="DiscoExpress navigation bar"><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode numberSource css number-lines code-with-copy"><code class="sourceCode css"><span id="cb2-1"><a href="" aria-label="1"></a>header {</span>
 <span id="cb2-2"><a href="" aria-label="2"></a>  <span class="kw">background-color</span><span class="ch">:</span> <span class="cn">#111</span><span class="op">;</span></span>
 <span id="cb2-3"><a href="" aria-label="3"></a>  <span class="kw">color</span><span class="ch">:</span> <span class="cn">#f4ecd8</span><span class="op">;</span></span>
 <span id="cb2-4"><a href="" aria-label="4"></a>  <span class="kw">padding</span><span class="ch">:</span> <span class="dv">20</span><span class="dt">px</span> <span class="dv">40</span><span class="dt">px</span><span class="op">;</span></span>
@@ -296,7 +296,7 @@ Camilla Rascioni
 <h2>Carousel</h2>
 <div class="columns">
 <div class="column" style="width:45%;">
-<p><img data-src="images/carousel.png" style="width:100.0%"></p>
+<p><img src="images/carousel.png" style="width:100.0%" alt="DiscoExpress homepage carousel"></p>
 <p>3 slides, Bootstrap</p>
 </div><div class="column" style="width:55%;">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode numberSource html number-lines code-with-copy"><code class="sourceCode html"><span id="cb3-1"><a href="" aria-label="1"></a><span class="dt">&lt;</span><span class="kw">div</span><span class="ot"> id</span><span class="op">=</span><span class="st">"heroCarousel"</span><span class="ot"> class</span><span class="op">=</span><span class="st">"carousel slide carousel-fade"</span></span>
@@ -316,9 +316,9 @@ Camilla Rascioni
 <section id="shop-history-and-reviews" class="slide level2 center">
 <h2>Shop, history and reviews</h2>
 <div class="photos wide">
-<p><img data-src="images/shop.png"></p>
-<p><img data-src="images/history.png"></p>
-<p><img data-src="images/reviews.png"></p>
+<p><img src="images/shop.png" alt="DiscoExpress shop section with product categories"></p>
+<p><img src="images/history.png" alt="DiscoExpress history section"></p>
+<p><img src="images/reviews.png" alt="DiscoExpress customer reviews"></p>
 </div>
 <div class="columns">
 <div class="column" style="width:33%;">
@@ -349,7 +349,7 @@ Camilla Rascioni
 <section id="footer" class="slide level2 center">
 <h2>Footer</h2>
 
-<img data-src="images/footer.png" class="spaced r-stretch" style="width:65.0%"><div class="columns">
+<img src="images/footer.png" class="spaced r-stretch" style="width:65.0%" alt="DiscoExpress footer with contacts and opening hours"><div class="columns">
 <div class="column" style="width:50%;">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode numberSource html number-lines code-with-copy"><code class="sourceCode html"><span id="cb8-1"><a href="" aria-label="1"></a><span class="dt">&lt;</span><span class="kw">footer</span><span class="ot"> id</span><span class="op">=</span><span class="st">"contacts"</span><span class="dt">&gt;</span></span>
 <span id="cb8-2"><a href="" aria-label="2"></a>  <span class="dt">&lt;</span><span class="kw">div</span><span class="ot"> class</span><span class="op">=</span><span class="st">"container"</span><span class="dt">&gt;</span></span>
@@ -375,7 +375,7 @@ Camilla Rascioni
 <section id="cookie-banner-html" class="slide level2 center">
 <h2>Cookie banner: HTML</h2>
 
-<img data-src="images/cookies.png" class="spaced r-stretch" style="width:50.0%"><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode numberSource html number-lines code-with-copy"><code class="sourceCode html"><span id="cb10-1"><a href="" aria-label="1"></a><span class="dt">&lt;</span><span class="kw">div</span><span class="ot"> id</span><span class="op">=</span><span class="st">"cookie-banner"</span><span class="ot"> class</span><span class="op">=</span><span class="st">"cookie-banner"</span><span class="dt">&gt;</span></span>
+<img src="images/cookies.png" class="spaced r-stretch" style="width:50.0%" alt="DiscoExpress cookie banner"><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode numberSource html number-lines code-with-copy"><code class="sourceCode html"><span id="cb10-1"><a href="" aria-label="1"></a><span class="dt">&lt;</span><span class="kw">div</span><span class="ot"> id</span><span class="op">=</span><span class="st">"cookie-banner"</span><span class="ot"> class</span><span class="op">=</span><span class="st">"cookie-banner"</span><span class="dt">&gt;</span></span>
 <span id="cb10-2"><a href="" aria-label="2"></a>  <span class="dt">&lt;</span><span class="kw">p</span><span class="dt">&gt;</span>We use cookies to improve your experience.<span class="dt">&lt;/</span><span class="kw">p</span><span class="dt">&gt;</span></span>
 <span id="cb10-3"><a href="" aria-label="3"></a>  <span class="dt">&lt;</span><span class="kw">div</span><span class="dt">&gt;</span></span>
 <span id="cb10-4"><a href="" aria-label="4"></a>    <span class="dt">&lt;</span><span class="kw">button</span><span class="ot"> id</span><span class="op">=</span><span class="st">"accept-cookies"</span><span class="ot"> class</span><span class="op">=</span><span class="st">"btn btn-danger btn-sm"</span><span class="dt">&gt;</span>Accept<span class="dt">&lt;/</span><span class="kw">button</span><span class="dt">&gt;</span></span>
@@ -442,7 +442,7 @@ Camilla Rascioni
 <section id="responsive-design" class="slide level2 center">
 <h2>Responsive design</h2>
 <div class="phone">
-<p><img data-src="images/mobile.png" height="520"></p>
+<p><img src="images/mobile.png" alt="DiscoExpress homepage on a phone" height="520"></p>
 <div class="phone-text">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode numberSource css number-lines code-with-copy"><code class="sourceCode css"><span id="cb14-1"><a href="" aria-label="1"></a><span class="im">@media</span> <span class="fu">(</span><span class="kw">max-width</span><span class="ch">:</span> <span class="dv">768</span><span class="dt">px</span><span class="fu">)</span> {</span>
 <span id="cb14-2"><a href="" aria-label="2"></a>  header {</span>
@@ -719,7 +719,7 @@ Camilla Rascioni
         ]
       });
     </script>
-    <script id="quarto-html-after-body" type="application/javascript">
+    <script id="quarto-html-after-body">
       window.document.addEventListener("DOMContentLoaded", function (event) {
         const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
         tabsets.forEach(function(tabset) {
