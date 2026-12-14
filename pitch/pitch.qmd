@@ -5,7 +5,7 @@ author: "Camilla Rascioni"
 include-in-header:
   - text: |
       <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Oswald:wght@600&display=swap" rel="stylesheet">
-      <link rel="icon" href="../website/images/logo.png">
+      <link rel="icon" href="../images/logo.png">
 format:
   revealjs:
     theme: default
@@ -32,7 +32,7 @@ format:
 - One page, built for desktop and phone
 - SEO: title, description and main heading written around *vinyl records in Milan*
 
-[Visit the website](../website/index.html)
+[Visit the website](../index.html)
 
 ## Before
 
